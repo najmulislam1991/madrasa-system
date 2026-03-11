@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* { font-family: 'Noto Serif Bengali', 'SolaimanLipi', serif; }
+
+body { background: #f0f4f0; min-height: 100vh; }
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #f1f1f1; }
+::-webkit-scrollbar-thumb { background: #1B5E20; border-radius: 3px; }
+
+@keyframes fadeIn { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes pulse-gold { 0%, 100% { box-shadow: 0 0 0 0 rgba(201, 168, 76, 0.4); } 70% { box-shadow: 0 0 0 10px rgba(201, 168, 76, 0); } }
+@keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+
+.fade-in { animation: fadeIn 0.5s ease-out; }
+.gold-pulse { animation: pulse-gold 2s infinite; }
+.spin { animation: spin 1s linear infinite; }
+
+.islamic-pattern {
+  background-image: radial-gradient(circle at 25% 25%, rgba(201,168,76,0.1) 0%, transparent 50%),
+    radial-gradient(circle at 75% 75%, rgba(201,168,76,0.1) 0%, transparent 50%);
+}
